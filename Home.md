@@ -1,0 +1,9 @@
+Welcome to the HP9470M-OS-X wiki!
+
+U盘启动盘的制作参考了以下的文章：  
+[Booting the OS X installer on LAPTOPS with Clover](https://www.tonymacx86.com/threads/guide-booting-the-os-x-installer-on-laptops-with-clover.148093/)
+
+**将U盘格式化成GPT或MBR都可以，MBR比较方便，可以直接访问EFI分区**
+
+输入以下命令将U盘格式化成MBR：   
+`diskutil partitionDisk /dev/diskN 2 MBR FAT32 "CLOVER EFI" 200Mi HFS+J "install_osx" R`  
