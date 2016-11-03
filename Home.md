@@ -12,3 +12,10 @@ U盘启动盘的制作参考了以下的文章：
     # second partition, "install_osx", HFS+J, remainder
     diskutil partitionDisk /dev/diskN 2 MBR FAT32 "CLOVER EFI" 200Mi HFS+J "install_osx" R
 
+制作安装盘：
+
+    # copy installer image
+    sudo "/Applications/Install macOS Sierra.app/Contents/Resources/createinstallmedia" --volume  /Volumes/install_osx --applicationpath "/Applications/Install macOS Sierra.app" --nointeraction
+    
+    # rename
+    sudo diskutil rename "Install macOS Sierra" install_osx
