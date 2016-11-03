@@ -19,3 +19,5 @@ U盘启动盘的制作参考了以下的文章：
     
     # rename
     sudo diskutil rename "Install macOS Sierra" install_osx
+
+[Fix macOS Sierra DP1 BCM94532Z WiFi](http://www.insanelymac.com/forum/topic/312759-fix-macos-sierra-dp1-bcm94532z-wifi/)  
