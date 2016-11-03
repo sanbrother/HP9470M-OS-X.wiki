@@ -5,5 +5,10 @@ U盘启动盘的制作参考了以下的文章：
 
 **将U盘格式化成GPT或MBR都可以，MBR比较方便，可以直接访问EFI分区**
 
-输入以下命令将U盘格式化成MBR：   
-`diskutil partitionDisk /dev/diskN 2 MBR FAT32 "CLOVER EFI" 200Mi HFS+J "install_osx" R`  
+输入以下命令将U盘格式化成MBR：  
+
+    # repartition /dev/disk1 MBR, two partitions
+    # first partition, "CLOVER EFI" FAT32, 200MiB
+    # second partition, "install_osx", HFS+J, remainder
+    diskutil partitionDisk /dev/diskN 2 MBR FAT32 "CLOVER EFI" 200Mi HFS+J "install_osx" R
+
