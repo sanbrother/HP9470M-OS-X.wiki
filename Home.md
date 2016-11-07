@@ -1,5 +1,7 @@
 Welcome to the HP9470M-OS-X wiki!
 
+[HP ProBook/EliteBook/Zbook using Clover UEFI hotpatch (10.11)](https://www.tonymacx86.com/threads/guide-hp-probook-elitebook-zbook-using-clover-uefi-hotpatch-10-11.189416/)
+
 U盘启动盘的制作参考了以下的文章：  
 [Booting the OS X installer on LAPTOPS with Clover](https://www.tonymacx86.com/threads/guide-booting-the-os-x-installer-on-laptops-with-clover.148093/)
 
