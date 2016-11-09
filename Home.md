@@ -2,6 +2,8 @@ Welcome to the HP9470M-OS-X wiki!
 
 [Clover配置文件说明](http://bbs.pcbeta.com/viewthread-1485696-1-1.html)  
 
+[Resolve boot screen garble](https://www.tonymacx86.com/threads/fix-resolve-boot-screen-garble.175799/)  
+
 [READ FIRST! Laptop Frequent Questions](https://www.tonymacx86.com/threads/faq-read-first-laptop-frequent-questions.164990/)  
 
 [HP ProBook/EliteBook/Zbook using Clover UEFI hotpatch (10.11)](https://www.tonymacx86.com/threads/guide-hp-probook-elitebook-zbook-using-clover-uefi-hotpatch-10-11.189416/)
