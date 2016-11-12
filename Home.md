@@ -1,5 +1,7 @@
 Welcome to the HP9470M-OS-X wiki!
 
+[AirPortBrcm4360更改Country Code的方法](https://www.tonymacx86.com/threads/changing-wifi-country-code-in-clover-patch.186957/)
+
 [Clover配置文件说明](http://bbs.pcbeta.com/viewthread-1485696-1-1.html)  
 
 [Resolve boot screen garble](https://www.tonymacx86.com/threads/fix-resolve-boot-screen-garble.175799/)  
